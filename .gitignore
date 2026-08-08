@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+config.json
+email_reminders.db
+.vscode/

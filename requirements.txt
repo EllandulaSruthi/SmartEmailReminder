@@ -1,0 +1,4 @@
+plyer
+schedule
+pyttsx3
+python-dateutil
